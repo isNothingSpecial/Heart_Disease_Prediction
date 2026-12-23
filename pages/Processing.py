@@ -21,7 +21,7 @@ input_age = st.number_input ("age")
 #max_value=df('precipation').max()
 
 input_sex = st.number_input ("sex")
-st.caption('Input 0 for Male,1 for Female')
+st.caption('Input 1 for Male, 0 for Female')
 #min_value=df('precipation').min()
 #max_value=df('precipation').max()
 
@@ -160,14 +160,14 @@ if Predict:
                 st.caption (f"f1 Score : {f1}")
 
         elif algorithm == 'Complementary':
-            nb_b = ComplementNB()
-            nb_b.fit(X_train, y_train)
-            nb_b_predict = nb_b.predict(X_test)
+            nb_c = ComplementNB()
+            nb_c.fit(X_train, y_train)
+            nb_c_predict = nb_c.predict(X_test)
             nb_c_score = accuracy_score(y_test, nb_c_predict)
             precision = precision_score(y_test, nb_c_predict, average='weighted')
             recall = recall_score(y_test, nb_c_predict, average='weighted')
             f1 = f1_score(y_test, nb_c_predict, average='weighted')
-            prediction = nb_b.predict([[age,sex,cp,trestbps,chol,fbs,restecg,thalach,exang,oldpeak]])[0]
+            prediction = nb_c.predict([[age,sex,cp,trestbps,chol,fbs,restecg,thalach,exang,oldpeak]])[0]
             result = str(prediction)
 
             if result == '0':

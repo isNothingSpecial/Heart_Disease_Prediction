@@ -20,13 +20,13 @@ st.sidebar.write('Bagus Rahma Aulia Chandra - A11.2017.10295')
 
 st.title(''' PENGOLAHAN DATA SAKIT JANTUNG DI HUNGARIA DENGAN MENGGUNAKAN ALGORITMA NAIVE BAYES DAN SVM ''')
 st.markdown('''   Dataset yang akan dianalisa adalah data pasien yang terindikasi penyakit jantung dan yang tidak terindikasi sakit jantung,ditinjau melalui,data-data seperti :
-- CP (Constrictive Pericarditis)
+- CP (Chest Pain Type / jenis nyeri dada)
 - Trestbps (The Resting Blood Pressure)
 - Chol (Cholesterol)
 - FBS (Fasting Blood Sugar)
-- Restecg Result (Resting Electrographic Result)
-- Thalach (Maximum Heart Rated Achieved)
-- Exang (Excercise Incduced Angina)
+- Restecg Result (Resting Electrocardiographic Result)
+- Thalach (Maximum Heart Rate Achieved)
+- Exang (Exercise Induced Angina)
 - Oldpeak 
  ''')
 
@@ -36,9 +36,9 @@ st.markdown(''' Setelah dilakukan proses data cleaning dan data processing antar
             - Pengecheckan NULL Value
             - Menghapus kolom yang tidak diperlukan
             - Mengidentifikasi Target Class
-            - Ditampilkan dalam bentuk diagram (Visualisasi Data
+            - Ditampilkan dalam bentuk diagram (Visualisasi Data)
             - Pemrosesan dengan menggunakan algoritma yang tersedia
-        
-Berikut adalah contoh data yang sudah di Grouping berdasar Kolom Dates dibuang ''')
+
+Berikut adalah data setelah kolom slope, ca, dan thal (sebagian besar nilainya kosong) dibuang ''')
 
 st.write(df_proc)
